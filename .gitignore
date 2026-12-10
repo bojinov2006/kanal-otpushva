@@ -1,0 +1,28 @@
+
+# Google Apps Script and private configuration
+google-apps-script/
+.clasp.json
+.clasprc.json
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+service-account*.json
+
+# Private data and backups
+*.bak
+*.old
+*.log
+*.sql
+*.zip
+*.csv
+*.xlsx
+*.xls
+*.gsheet
+
+# Development files
+.DS_Store
+Thumbs.db
+node_modules/
+_source/
